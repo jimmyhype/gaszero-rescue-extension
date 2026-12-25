@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GasZero Rescue — 0-Gas &amp; Polymarket USDC.e Checker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon-48.png" alt="GasZero Rescue" width="24" height="24" />
+        <span class="brand-name">GasZero Rescue</span>
+        <span class="ver-pill">v0.1.0</span>
+      </div>
+      <a
+        class="ext-link"
+        href="https://gaszero-rescue.hype-support.workers.dev/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Open Web App &nearr;</a>
+    </header>
+
+    <main class="main">
+      <form id="scanForm" class="scan-form" autocomplete="off">
+        <label class="label" for="addressInput">EVM Wallet Address (Read-Only Scan)</label>
+        <div class="input-row">
+          <input
+            id="addressInput"
+            type="text"
+            class="input mono"
+            placeholder="0x..."
+            spellcheck="false"
+            maxlength="66"
+          />
+          <button type="submit" id="scanBtn" class="btn btn-primary">Scan</button>
+        </div>
+        <div class="quick-row">
+          <button type="button" id="sampleBtn" class="btn btn-ghost">Try Sample Wallet</button>
+          <button type="button" id="clearBtn" class="btn btn-ghost">Clear</button>
+        </div>
+      </form>
+
+      <div id="statusBox" class="status-box hidden" role="status"></div>
+      <div id="errorBox" class="error-box hidden" role="alert"></div>
+
+      <section id="resultsSection" class="results hidden" aria-label="Wallet Scan Results">
+        <div class="kpi-row">
+          <div class="kpi">
+            <div class="kpi-label">Tracked Value</div>
+            <div class="kpi-val mono" id="totalUsd">$0.00</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Stranded Chains</div>
+            <div class="kpi-val mono" id="strandedCount">0</div>
+          </div>
+        </div>
+
+        <div id="usdceAlert" class="usdce-alert hidden"></div>
+
+        <div id="chainsList" class="chains-list"></div>
+
+        <div class="rescue-links">
+          <div class="rescue-links-title">1-Click Rescue Terminal Links</div>
+          <div class="rescue-btn-grid">
+            <a id="linkCow" class="btn btn-emerald" target="_blank" rel="noopener noreferrer">$0 Gas CoW Swap &nearr;</a>
+            <a id="linkLifi" class="btn btn-cyan" target="_blank" rel="noopener noreferrer">LI.FI Gas Refuel &nearr;</a>
+            <a id="linkSwap" class="btn btn-amber" target="_blank" rel="noopener noreferrer">Polymarket USDC.e Swap &nearr;</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mozilla "No Surprises" Disclosure Footer (always visible) -->
+    <footer class="disclosure-footer">
+      <p>
+        Wallet scanning is 100% free with zero tracking. Optional on-chain rescues launched on
+        gaszero-rescue.hype-support.workers.dev include a transparent 0.35%&ndash;0.50% protocol
+        integrator fee paid on-chain through audited CoW / LI.FI / KyberSwap contracts.
+      </p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

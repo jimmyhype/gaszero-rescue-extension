@@ -1,0 +1,21 @@
+{
+  "name": "gaszero-rescue-extension",
+  "version": "0.1.0",
+  "description": "Open-source Firefox MV3 companion extension for GasZero Rescue: check any EVM wallet for stranded $0 gas & legacy Polygon Polymarket USDC.e.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Hype Support <jimmywosupport@proton.me>",
+  "homepage": "https://gaszero-rescue.hype-support.workers.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jimmyhype/gaszero-rescue-extension.git"
+  },
+  "scripts": {
+    "icons": "node scripts/generate-icons.mjs",
+    "build": "node scripts/build-zip.mjs",
+    "test": "node --test tests/extension.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
