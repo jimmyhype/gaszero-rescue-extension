@@ -57,8 +57,13 @@ test("manifest.json conforms strictly to Firefox MV3 minimal-permission spec", (
   const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 
   assert.equal(manifest.manifest_version, 3);
-  assert.equal(manifest.name, "GasZero Rescue — 0-Gas & Polymarket USDC.e Checker");
-  assert.equal(manifest.version, "0.1.0");
+  assert.equal(manifest.name, "GasZero Rescue: Gasless Swap & USDC.e");
+  assert.ok(manifest.name.length <= 45, `manifest.name exceeds AMO 45-char limit: ${manifest.name.length}`);
+  if (manifest.short_name !== undefined) {
+    assert.ok(manifest.short_name.length <= 12, `manifest.short_name exceeds 12-char limit: ${manifest.short_name.length}`);
+  }
+  assert.ok(manifest.description.length <= 132, `manifest.description exceeds 132-char limit: ${manifest.description.length}`);
+  assert.equal(manifest.version, "0.1.1");
 
   // Version rule: no component may be 4, 13, or 14
   const parts = manifest.version.split(".").map(Number);
@@ -81,8 +86,9 @@ test("manifest.json conforms strictly to Firefox MV3 minimal-permission spec", (
   const gecko = manifest.browser_specific_settings?.gecko;
   assert.ok(gecko, "Missing browser_specific_settings.gecko");
   assert.equal(gecko.id, "gaszero-rescue@hype-support.dev");
-  assert.equal(gecko.strict_min_version, "128.0");
+  assert.equal(gecko.strict_min_version, "140.0");
   assert.deepEqual(gecko.data_collection_permissions, { required: ["none"] });
+  assert.equal(manifest.browser_specific_settings?.gecko_android?.strict_min_version, "142.0");
 });
 
 test("src/popup.html includes mandatory Mozilla No Surprises fee disclosure", () => {

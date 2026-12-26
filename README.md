@@ -1,4 +1,4 @@
-# GasZero Rescue — Firefox MV3 Companion Extension (`v0.1.0`)
+# GasZero Rescue — Firefox MV3 Companion Extension (`v0.1.1`)
 
 Open-source (MIT) Firefox Manifest V3 popup extension for **[GasZero Rescue](https://gaszero-rescue.hype-support.workers.dev/)**.
 

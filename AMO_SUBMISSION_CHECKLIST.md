@@ -1,4 +1,4 @@
-# Firefox Add-ons (AMO) Submission Checklist — GasZero Rescue `v0.1.0`
+# Firefox Add-ons (AMO) Submission Checklist — GasZero Rescue `v0.1.1`
 
 Publishing on Mozilla Add-ons (`addons.mozilla.org`) is **100% free** — no developer registration fee, no credit card, and no SMS required.
 
@@ -23,7 +23,7 @@ Confirm:
 5. When asked **"Do you need to submit source code?"**, select **No** (all JS/HTML/CSS is clean, human-readable, unminified vanilla source).
 
 ## 3. Store Listing Metadata (1 minute)
-- **Name**: `GasZero Rescue — 0-Gas & Polymarket USDC.e Checker`
+- **Name**: `GasZero Rescue: Gasless Swap & USDC.e`
 - **Summary**: `Check any EVM wallet for stranded $0 gas & legacy Polygon USDC.e, with 1-click links to gasless CoW/LI.FI/KyberSwap rescues.`
 - **Categories**: `Privacy & Security` / `Other` (or `Shopping` / `Web Development` depending on current AMO list)
 - **License**: `MIT License`

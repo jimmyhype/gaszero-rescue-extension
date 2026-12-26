@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "GasZero Rescue — 0-Gas & Polymarket USDC.e Checker",
-  "version": "0.1.0",
+  "name": "GasZero Rescue: Gasless Swap & USDC.e",
+  "version": "0.1.1",
   "description": "Check any EVM wallet for stranded $0 gas & legacy Polygon USDC.e, with 1-click links to gasless CoW/LI.FI/KyberSwap rescues.",
   "permissions": [
     "storage"
@@ -11,7 +11,7 @@
   ],
   "action": {
     "default_popup": "src/popup.html",
-    "default_title": "GasZero Rescue — 0-Gas & Polymarket USDC.e Checker",
+    "default_title": "GasZero Rescue: Gasless Swap & USDC.e",
     "default_icon": {
       "48": "icons/icon-48.png",
       "96": "icons/icon-96.png",
@@ -26,12 +26,15 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "gaszero-rescue@hype-support.dev",
-      "strict_min_version": "128.0",
+      "strict_min_version": "140.0",
       "data_collection_permissions": {
         "required": [
           "none"
         ]
       }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
     }
   }
 }

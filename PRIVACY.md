@@ -3,7 +3,7 @@
 **Effective Date:** 2026-01-01  
 **Publisher:** Hype Support (`jimmywosupport@proton.me`)  
 **Extension ID:** `gaszero-rescue@hype-support.dev`  
-**Version:** `0.1.0`
+**Version:** `0.1.1`
 
 ## Summary
 - **Data collected:** None (`data_collection_permissions.required: ["none"]`).
