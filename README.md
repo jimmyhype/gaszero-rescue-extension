@@ -2,6 +2,8 @@
 
 Open-source (MIT) Firefox Manifest V3 popup extension for **[GasZero Rescue](https://gaszero-rescue.hype-support.workers.dev/)**.
 
+- **Install live on Mozilla Add-ons (AMO #3184962):** https://addons.mozilla.org/addon/gaszero-rescue/
+
 Quickly inspect any EVM wallet address (`0x...`) across **Polygon, Base, Arbitrum, Optimism, and Ethereum** for:
 - **Stranded `$0` native gas traps** (e.g., USDC on Polygon with `0 POL`, or USDC on Base with `0 ETH`)
 - **Polymarket legacy `USDC.e` vs Native Polygon `USDC` splits**
@@ -27,8 +29,10 @@ npm test        # Run automated MV3, security hygiene, PNG & ZIP test suite
 1. Open `about:debugging#/runtime/this-firefox` in Firefox.
 2. Click **Load Temporary Add-on…** and select `manifest.json` (or `dist/gaszero-rescue-firefox.zip`).
 
-## Mozilla AMO Publishing
-See [AMO_SUBMISSION_CHECKLIST.md](./AMO_SUBMISSION_CHECKLIST.md) for the 5-minute free submission workflow (no credit card or SMS required).
+## Mozilla AMO Listing
+Approved and live on Mozilla Add-ons (`Addon#3184962`, `v0.1.1`): https://addons.mozilla.org/addon/gaszero-rescue/
+
+See [AMO_SUBMISSION_CHECKLIST.md](./AMO_SUBMISSION_CHECKLIST.md) for the historical submission checklist & field notes.
 
 ## License
 MIT © 2026 Hype Support (`jimmywosupport@proton.me`)
